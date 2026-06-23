@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+.npm-cache/
+.codex-docs-cache/
+context-handoff-prompt.md
+*.log
+*.tmp

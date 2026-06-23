@@ -1,0 +1,9 @@
+node_modules/
+coverage/
+dist/
+.npm-cache/
+.codex-docs-cache/
+context-handoff-prompt.md
+.DS_Store
+*.log
+*.tmp

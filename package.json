@@ -1,0 +1,43 @@
+{
+  "name": "context-handoff",
+  "version": "0.1.0",
+  "description": "Turn noisy debugging conversations and logs into handoff prompts for a fresh AI chat.",
+  "type": "module",
+  "main": "./src/handoff.js",
+  "exports": {
+    ".": "./src/handoff.js",
+    "./analyzer": "./src/analyzer.js"
+  },
+  "bin": {
+    "context-handoff": "./bin/context-handoff.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "commands/",
+    "integrations/",
+    "examples/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/context-handoff.js",
+    "demo": "node ./bin/context-handoff.js --target codex ./examples/noisy-debug-log.txt"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "prompt",
+    "context",
+    "handoff",
+    "codex",
+    "claude",
+    "deepseek",
+    "doubao"
+  ],
+  "author": "zhuanqianmaixiaoshipin",
+  "homepage": "https://github.com/zhuanqianmaixiaoshipin",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

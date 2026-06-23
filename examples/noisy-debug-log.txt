@@ -1,0 +1,26 @@
+我在一个 Vite 项目里运行开发服务器失败。
+
+PS D:\demo-app> npm run dev
+
+> demo-app@0.0.0 dev
+> vite
+
+Node.js v20.11.1
+vite v5.2.0 ready in 421 ms
+
+Error: Cannot find module './src/main.ts'
+Require stack:
+- D:\demo-app\vite.config.ts
+- D:\demo-app\node_modules\vite\dist\node\chunks\dep.js
+
+我之前尝试删除 node_modules 后重新 npm install，还是失败。
+我也修改过 vite.config.ts，把 alias 暂时删掉了，但没有变化。
+
+WARN deprecated sourcemap-codec@1.4.8
+WARN deprecated sourcemap-codec@1.4.8
+WARN deprecated sourcemap-codec@1.4.8
+
+OPENAI_API_KEY=sk-abcdefghijklmnopqrstuvwxyz123456
+
+Error: Cannot find module './src/main.ts'
+Error: Cannot find module './src/main.ts'
