@@ -1,4 +1,6 @@
-# context-handoff
+# a-context-handoff
+
+![a-context-handoff logo](docs/logo.png)
 
 把冗长的 AI 调试对话、终端报错和服务器日志，整理成一份可以交给新对话继续接手的 prompt。
 
@@ -8,7 +10,7 @@
 
 当一次对话被长日志撑满后，模型会变慢，回答质量下降，用户只能新开对话。但新对话不了解之前的项目背景、已尝试方案和关键错误，于是用户又要重新解释一遍。
 
-`context-handoff` 解决的就是这个交接问题：从混乱上下文中提取命令、报错、路径、版本、已尝试操作和下一步任务，生成一份新的 handoff prompt。
+`a-context-handoff` 解决的就是这个交接问题：从混乱上下文中提取命令、报错、路径、版本、已尝试操作和下一步任务，生成一份新的 handoff prompt。
 
 ## 特性
 

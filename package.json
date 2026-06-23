@@ -1,5 +1,5 @@
 {
-  "name": "context-handoff",
+  "name": "a-context-handoff",
   "version": "0.1.0",
   "description": "Turn noisy debugging conversations and logs into handoff prompts for a fresh AI chat.",
   "type": "module",
@@ -35,7 +35,14 @@
     "doubao"
   ],
   "author": "zhuanqianmaixiaoshipin",
-  "homepage": "https://github.com/zhuanqianmaixiaoshipin",
+  "homepage": "https://github.com/zhuanqianmaixiaoshipin/a-context-handoff",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhuanqianmaixiaoshipin/a-context-handoff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhuanqianmaixiaoshipin/a-context-handoff/issues"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=18"
